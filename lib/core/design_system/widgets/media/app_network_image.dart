@@ -1,7 +1,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
-import 'package:supabase_test/core/design_system/colors/app_colors.dart';
+import 'package:el_hamaky_store/core/design_system/colors/app_colors.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 class AppNetworkImage extends StatelessWidget {

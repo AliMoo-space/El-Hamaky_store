@@ -1,4 +1,4 @@
-package com.example.supabase_test
+package com.example.el_hamaky_store
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,4 +1,4 @@
-import 'package:supabase_test/features/auth/domain/entities/user_entity.dart';
+import 'package:el_hamaky_store/features/auth/domain/entities/user_entity.dart';
 
 class UserModel extends UserEntity {
   const UserModel({

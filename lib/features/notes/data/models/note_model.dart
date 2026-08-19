@@ -1,4 +1,4 @@
-import 'package:supabase_test/features/notes/domain/entities/note_entity.dart';
+import 'package:el_hamaky_store/features/notes/domain/entities/note_entity.dart';
 
 class NoteModel extends NoteEntity {
   const NoteModel({

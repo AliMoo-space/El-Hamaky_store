@@ -7,10 +7,10 @@
 // )
 
 import 'package:flutter/material.dart';
-import 'package:supabase_test/core/design_system/colors/app_colors.dart';
-import 'package:supabase_test/core/design_system/spacing/app_spacing.dart';
-import 'package:supabase_test/core/design_system/typography/app_text_styles.dart';
-import 'package:supabase_test/core/design_system/widgets/text/app_text.dart';
+import 'package:el_hamaky_store/core/design_system/colors/app_colors.dart';
+import 'package:el_hamaky_store/core/design_system/spacing/app_spacing.dart';
+import 'package:el_hamaky_store/core/design_system/typography/app_text_styles.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/text/app_text.dart';
 
 class AppSection extends StatelessWidget {
   const AppSection({

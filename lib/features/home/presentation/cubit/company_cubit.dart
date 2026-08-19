@@ -1,8 +1,8 @@
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/material.dart';
-import 'package:supabase_test/features/home/domain/entities/company_entity.dart';
-import 'package:supabase_test/features/home/domain/usecases/get_company_use_case.dart';
+import 'package:el_hamaky_store/features/home/domain/entities/company_entity.dart';
+import 'package:el_hamaky_store/features/home/domain/usecases/get_company_use_case.dart';
 
 part 'company_state.dart';
 

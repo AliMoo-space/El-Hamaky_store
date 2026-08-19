@@ -1,17 +1,17 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_test/core/routing/app_routes.dart';
-import 'package:supabase_test/core/routing/page_transition.dart';
-import 'package:supabase_test/core/services/service_locator.dart';
-import 'package:supabase_test/features/auth/presentation/cubit/auth_cubit.dart';
-import 'package:supabase_test/features/auth/presentation/screens/sign_in_screen.dart';
-import 'package:supabase_test/features/auth/presentation/screens/sign_up_screen.dart';
-import 'package:supabase_test/features/home/presentation/cubit/company_cubit.dart';
-import 'package:supabase_test/features/home/presentation/cubit/package_cubit.dart';
-import 'package:supabase_test/features/home/presentation/screens/home_screen.dart';
-import 'package:supabase_test/features/notes/presentation/screens/note_screen.dart';
-import 'package:supabase_test/features/splash/cubit/splash_cubit.dart';
-import 'package:supabase_test/features/splash/splash_screen.dart';
+import 'package:el_hamaky_store/core/routing/app_routes.dart';
+import 'package:el_hamaky_store/core/routing/page_transition.dart';
+import 'package:el_hamaky_store/core/services/service_locator.dart';
+import 'package:el_hamaky_store/features/auth/presentation/cubit/auth_cubit.dart';
+import 'package:el_hamaky_store/features/auth/presentation/screens/sign_in_screen.dart';
+import 'package:el_hamaky_store/features/auth/presentation/screens/sign_up_screen.dart';
+import 'package:el_hamaky_store/features/home/presentation/cubit/company_cubit.dart';
+import 'package:el_hamaky_store/features/home/presentation/cubit/package_cubit.dart';
+import 'package:el_hamaky_store/features/home/presentation/screens/home_screen.dart';
+import 'package:el_hamaky_store/features/notes/presentation/screens/note_screen.dart';
+import 'package:el_hamaky_store/features/splash/cubit/splash_cubit.dart';
+import 'package:el_hamaky_store/features/splash/splash_screen.dart';
 
 class RouterGenerationConfig {
   static GoRouter goRouter = GoRouter(

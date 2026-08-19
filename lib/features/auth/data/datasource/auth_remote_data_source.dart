@@ -1,4 +1,4 @@
-import 'package:supabase_test/features/auth/data/models/user_model.dart';
+import 'package:el_hamaky_store/features/auth/data/models/user_model.dart';
 
 abstract class AuthRemoteDataSource {
   Future<UserModel?> getCurrentUser();

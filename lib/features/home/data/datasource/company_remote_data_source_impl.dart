@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:supabase_test/core/errors/exception.dart';
-import 'package:supabase_test/features/home/data/datasource/company_remote_data_source.dart';
-import 'package:supabase_test/features/home/data/models/company_model.dart';
+import 'package:el_hamaky_store/core/errors/exception.dart';
+import 'package:el_hamaky_store/features/home/data/datasource/company_remote_data_source.dart';
+import 'package:el_hamaky_store/features/home/data/models/company_model.dart';
 
 class CompanyRemoteDataSourceImpl implements CompanyRemoteDataSource {
   final SupabaseClient supabase;
@@ -14,7 +14,7 @@ class CompanyRemoteDataSourceImpl implements CompanyRemoteDataSource {
       final response = await supabase
           .from('companies')
           .select()
-          .order('created_at', ascending: true);
+          .order('created_at', ascending: false);
       debugPrint(response.toString());
 
       return (response as List)

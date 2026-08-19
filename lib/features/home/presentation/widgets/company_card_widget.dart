@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
-import 'package:supabase_test/core/design_system/colors/app_colors.dart';
-import 'package:supabase_test/core/design_system/spacing/app_radius.dart';
-import 'package:supabase_test/core/design_system/spacing/app_spacing.dart';
-import 'package:supabase_test/core/design_system/typography/app_text_styles.dart';
-import 'package:supabase_test/core/design_system/widgets/layout/app_card.dart';
-import 'package:supabase_test/core/design_system/widgets/media/app_assets.dart';
-import 'package:supabase_test/core/design_system/widgets/media/app_image.dart';
-import 'package:supabase_test/core/design_system/widgets/media/app_network_image.dart';
-import 'package:supabase_test/core/design_system/widgets/text/app_text.dart';
-import 'package:supabase_test/core/utils/color_helper.dart';
-import 'package:supabase_test/features/home/domain/entities/company_entity.dart';
+import 'package:el_hamaky_store/core/design_system/colors/app_colors.dart';
+import 'package:el_hamaky_store/core/design_system/spacing/app_radius.dart';
+import 'package:el_hamaky_store/core/design_system/spacing/app_spacing.dart';
+import 'package:el_hamaky_store/core/design_system/typography/app_text_styles.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/layout/app_card.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/media/app_assets.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/media/app_image.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/media/app_network_image.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/text/app_text.dart';
+import 'package:el_hamaky_store/core/utils/color_helper.dart';
+import 'package:el_hamaky_store/features/home/domain/entities/company_entity.dart';
 
 class CompanyCardWidget extends StatelessWidget {
   const CompanyCardWidget({

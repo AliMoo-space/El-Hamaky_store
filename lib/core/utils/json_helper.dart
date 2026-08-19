@@ -1,4 +1,4 @@
-import 'package:supabase_test/core/errors/exception.dart';
+import 'package:el_hamaky_store/core/errors/exception.dart';
 
 class JsonHelper {
   const JsonHelper._();

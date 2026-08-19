@@ -1,10 +1,10 @@
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
-import 'package:supabase_test/features/notes/domain/entities/note_entity.dart';
-import 'package:supabase_test/features/notes/domain/usecases/add_note_use_case.dart';
-import 'package:supabase_test/features/notes/domain/usecases/delete_note_use_case.dart';
-import 'package:supabase_test/features/notes/domain/usecases/get_note_usecase.dart';
-import 'package:supabase_test/features/notes/domain/usecases/update_note_use_case.dart';
+import 'package:el_hamaky_store/features/notes/domain/entities/note_entity.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/add_note_use_case.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/delete_note_use_case.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/get_note_usecase.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/update_note_use_case.dart';
 
 part 'notes_state.dart';
 

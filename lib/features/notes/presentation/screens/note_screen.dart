@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:supabase_test/core/services/service_locator.dart';
-import 'package:supabase_test/features/notes/domain/entities/note_entity.dart';
-import 'package:supabase_test/features/notes/presentation/cubit/notes_cubit.dart';
-import 'package:supabase_test/features/notes/presentation/widgets/empty_notes_view.dart';
-import 'package:supabase_test/features/notes/presentation/widgets/loading_view.dart';
-import 'package:supabase_test/features/notes/presentation/widgets/note_dialog.dart';
-import 'package:supabase_test/features/notes/presentation/widgets/note_item.dart';
-import 'package:supabase_test/features/notes/presentation/widgets/notes_error_view.dart';
+import 'package:el_hamaky_store/core/services/service_locator.dart';
+import 'package:el_hamaky_store/features/notes/domain/entities/note_entity.dart';
+import 'package:el_hamaky_store/features/notes/presentation/cubit/notes_cubit.dart';
+import 'package:el_hamaky_store/features/notes/presentation/widgets/empty_notes_view.dart';
+import 'package:el_hamaky_store/features/notes/presentation/widgets/loading_view.dart';
+import 'package:el_hamaky_store/features/notes/presentation/widgets/note_dialog.dart';
+import 'package:el_hamaky_store/features/notes/presentation/widgets/note_item.dart';
+import 'package:el_hamaky_store/features/notes/presentation/widgets/notes_error_view.dart';
 
 class NoteScreen extends StatelessWidget {
   const NoteScreen({super.key});

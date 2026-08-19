@@ -1,7 +1,7 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:supabase_test/core/errors/exception.dart';
-import 'package:supabase_test/features/notes/data/datasource/note_remote_data_source.dart';
-import 'package:supabase_test/features/notes/data/models/note_model.dart';
+import 'package:el_hamaky_store/core/errors/exception.dart';
+import 'package:el_hamaky_store/features/notes/data/datasource/note_remote_data_source.dart';
+import 'package:el_hamaky_store/features/notes/data/models/note_model.dart';
 
 class NoteRemoteDataSourceImpl implements NoteRemoteDataSource {
   final SupabaseClient supabase;

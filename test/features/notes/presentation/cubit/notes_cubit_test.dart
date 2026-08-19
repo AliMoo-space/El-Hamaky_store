@@ -1,13 +1,13 @@
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:supabase_test/core/errors/failure.dart';
-import 'package:supabase_test/features/notes/domain/entities/note_entity.dart';
-import 'package:supabase_test/features/notes/domain/repo/note_repo.dart';
-import 'package:supabase_test/features/notes/domain/usecases/add_note_use_case.dart';
-import 'package:supabase_test/features/notes/domain/usecases/delete_note_use_case.dart';
-import 'package:supabase_test/features/notes/domain/usecases/get_note_usecase.dart';
-import 'package:supabase_test/features/notes/domain/usecases/update_note_use_case.dart';
-import 'package:supabase_test/features/notes/presentation/cubit/notes_cubit.dart';
+import 'package:el_hamaky_store/core/errors/failure.dart';
+import 'package:el_hamaky_store/features/notes/domain/entities/note_entity.dart';
+import 'package:el_hamaky_store/features/notes/domain/repo/note_repo.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/add_note_use_case.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/delete_note_use_case.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/get_note_usecase.dart';
+import 'package:el_hamaky_store/features/notes/domain/usecases/update_note_use_case.dart';
+import 'package:el_hamaky_store/features/notes/presentation/cubit/notes_cubit.dart';
 
 class _FakeNoteRepo implements NoteRepo {
   _FakeNoteRepo(this._notes);

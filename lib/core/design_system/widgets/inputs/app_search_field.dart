@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:supabase_test/core/design_system/widgets/inputs/app_text_field.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/inputs/app_text_field.dart';
 
 class AppSearchField extends StatelessWidget {
   const AppSearchField({

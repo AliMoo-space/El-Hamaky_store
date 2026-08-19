@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:go_router/go_router.dart';
-import 'package:supabase_test/core/design_system/widgets/media/app_assets.dart';
-import 'package:supabase_test/core/design_system/widgets/media/app_image.dart';
-import 'package:supabase_test/core/routing/app_routes.dart';
-import 'package:supabase_test/features/splash/cubit/splash_cubit.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/media/app_assets.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/media/app_image.dart';
+import 'package:el_hamaky_store/core/routing/app_routes.dart';
+import 'package:el_hamaky_store/features/splash/cubit/splash_cubit.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});

@@ -1,5 +1,5 @@
-import 'package:supabase_test/core/utils/json_helper.dart';
-import 'package:supabase_test/features/home/domain/entities/company_entity.dart';
+import 'package:el_hamaky_store/core/utils/json_helper.dart';
+import 'package:el_hamaky_store/features/home/domain/entities/company_entity.dart';
 
 class CompanyModel extends CompanyEntity {
   const CompanyModel({

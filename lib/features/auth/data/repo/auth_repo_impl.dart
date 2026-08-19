@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:supabase_test/core/errors/exception.dart';
-import 'package:supabase_test/core/errors/failure.dart';
-import 'package:supabase_test/features/auth/data/datasource/auth_remote_data_source.dart';
-import 'package:supabase_test/features/auth/domain/entities/user_entity.dart';
-import 'package:supabase_test/features/auth/domain/repo/auth_repo.dart';
+import 'package:el_hamaky_store/core/errors/exception.dart';
+import 'package:el_hamaky_store/core/errors/failure.dart';
+import 'package:el_hamaky_store/features/auth/data/datasource/auth_remote_data_source.dart';
+import 'package:el_hamaky_store/features/auth/domain/entities/user_entity.dart';
+import 'package:el_hamaky_store/features/auth/domain/repo/auth_repo.dart';
 
 class AuthRepoImpl implements AuthRepo {
   final AuthRemoteDataSource remoteDataSource;

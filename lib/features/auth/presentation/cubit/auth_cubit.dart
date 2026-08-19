@@ -1,10 +1,10 @@
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
-import 'package:supabase_test/features/auth/domain/entities/user_entity.dart';
-import 'package:supabase_test/features/auth/domain/usecases/get_current_user_use_case.dart';
-import 'package:supabase_test/features/auth/domain/usecases/sign_in_use_case.dart';
-import 'package:supabase_test/features/auth/domain/usecases/sign_out_use_case.dart';
-import 'package:supabase_test/features/auth/domain/usecases/sign_up_use_case.dart';
+import 'package:el_hamaky_store/features/auth/domain/entities/user_entity.dart';
+import 'package:el_hamaky_store/features/auth/domain/usecases/get_current_user_use_case.dart';
+import 'package:el_hamaky_store/features/auth/domain/usecases/sign_in_use_case.dart';
+import 'package:el_hamaky_store/features/auth/domain/usecases/sign_out_use_case.dart';
+import 'package:el_hamaky_store/features/auth/domain/usecases/sign_up_use_case.dart';
 
 part 'auth_state.dart';
 

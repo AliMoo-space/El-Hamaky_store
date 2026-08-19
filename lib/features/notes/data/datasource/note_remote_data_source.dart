@@ -1,4 +1,4 @@
-import 'package:supabase_test/features/notes/data/models/note_model.dart';
+import 'package:el_hamaky_store/features/notes/data/models/note_model.dart';
 
 abstract class NoteRemoteDataSource {
   Future<List<NoteModel>> getNotes();

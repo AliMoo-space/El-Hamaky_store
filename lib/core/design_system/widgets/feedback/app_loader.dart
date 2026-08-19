@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:supabase_test/core/design_system/colors/app_colors.dart';
-import 'package:supabase_test/core/design_system/widgets/text/app_text.dart';
+import 'package:el_hamaky_store/core/design_system/colors/app_colors.dart';
+import 'package:el_hamaky_store/core/design_system/widgets/text/app_text.dart';
 
 class AppLoader extends StatelessWidget {
   const AppLoader({
@@ -60,7 +60,7 @@ class AppFullScreenLoader extends StatelessWidget {
 
 
 // import 'package:flutter/material.dart';
-// import 'package:supabase_test/core/design_system/colors/app_colors.dart';
+// import 'package:el_hamaky_store/core/design_system/colors/app_colors.dart';
 
 
 // enum AppLoaderSize {

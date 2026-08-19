@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
-import 'package:supabase_test/core/routing/router_generation_config.dart';
-import 'package:supabase_test/core/design_system/theme/app_theme.dart';
+import 'package:el_hamaky_store/core/routing/router_generation_config.dart';
+import 'package:el_hamaky_store/core/design_system/theme/app_theme.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:supabase_test/core/services/service_locator.dart';
+import 'package:el_hamaky_store/core/services/service_locator.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:supabase_test/core/design_system/colors/app_colors.dart';
+import 'package:el_hamaky_store/core/design_system/colors/app_colors.dart';
 
 class AppDivider extends StatelessWidget {
   const AppDivider({
